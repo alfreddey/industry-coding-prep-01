@@ -6,8 +6,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class SeatmapApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(SeatmapApplication.class, args);
-	}
+    public static void main(String[] args) {
+        SpringApplication.run(SeatmapApplication.class, args);
+    }
 
 }
