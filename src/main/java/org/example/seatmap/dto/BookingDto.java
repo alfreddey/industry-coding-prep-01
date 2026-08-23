@@ -1,4 +1,8 @@
-package org.example.seatmap.entity.dto;
+package org.example.seatmap.dto;
 
-public class BookingDto {
+public record BookingDto(Integer seatNumber, String passengerId) {
+    @Override
+    public String toString() {
+        return "(" + seatNumber + ", " + passengerId + ")";
+    }
 }

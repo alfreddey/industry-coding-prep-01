@@ -1,4 +1,3 @@
 package org.example.seatmap.event;
 
-public interface Event {
-}
+public interface Event {}
